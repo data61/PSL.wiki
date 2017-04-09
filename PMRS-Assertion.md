@@ -1,4 +1,4 @@
-Current used assertion in database:
+**Current used assertion in database:**
 
 Existence of:
 
@@ -32,13 +32,13 @@ Existence of:
 
 15.Check if the length of outmost constant is greater than 1.(a function Constant)
 
-Currently written but not used assertion:
+**Currently written but not used assertion:**
 
 Check if all constants are defined in Main
 
 Check if there is a constant with prefix "Real"
 
-Possible future assertion:
+**Possible future assertion:**
 
 Expanding into integer feature:
 
